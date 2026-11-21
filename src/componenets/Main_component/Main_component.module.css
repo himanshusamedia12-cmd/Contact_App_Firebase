@@ -1,0 +1,96 @@
+.Main_Conyainer {
+    /* background-color: aquamarine; */
+    width: 100%;
+    height: 100%;
+    display: flex;
+
+
+}
+
+.Fome_container {
+    width: 50%;
+    height: 100%;
+    padding-top: 16px;
+
+    display: flex;
+    justify-content: center;
+
+}
+
+.Fome {
+       width: 90%;
+    height: 70%;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+   
+}
+
+.Button_Container{
+   
+    width: 100%;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+}
+
+.Buttton{
+    padding: 5px;
+    width: 300px;
+}
+
+.Buttton_VIA_Email{
+    width: 530px;
+    padding: 6px;
+}
+
+.input_container{
+     width: 530px;
+     margin-top: 20px;
+     display: flex;
+     flex-direction: column;
+
+     
+}
+.Main_input{
+    padding: 5px;
+    border: 2px solid black;
+}
+
+.Main_Area_input{
+      padding: 5px;
+    border: 2px solid black;
+    height: 180px;
+}
+
+.submit_button{
+    background-color: brown;
+    width: 30%;
+    margin-top: 30px;
+    padding:4px 0 4px 0;
+    cursor: pointer;
+   
+}
+
+
+.Contect_US_image_container{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: center;
+  
+}
+
+
+
+.Contect_US_image{
+    width: 80%;
+    height: 90%;
+}
+
+
+
