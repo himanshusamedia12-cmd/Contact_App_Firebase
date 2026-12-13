@@ -1,12 +1,12 @@
-import React from "react";
-import Nevigation from "./componenets/Nevigation/Nevigation.jsx";
-import Description_Contact_US from "./componenets/Description_Contact_US/Description_Contact_US.jsx";
-import Main_component from "./componenets/Main_component/Main_component.jsx";
+import ContactAdv from "./componenets/ContactAdv/ContactAdv"
+import Header from "./componenets/Header/Header"
+import MainContain from "./componenets/MainContact/MainContact"
+
 const App = () =>{
   return<>
-  <Nevigation/>
-  <Description_Contact_US/>
-  <Main_component/>
+  <Header/>
+  <ContactAdv/>
+  <MainContain/>
   </>
 }
 

@@ -1,0 +1,239 @@
+.MainContain {
+    width: 100%;
+    padding: 2rem 5rem;
+    display: flex;
+    /* flex-wrap: wrap; */
+    gap: 20px;
+}
+
+.AddContact {
+    width: 40%;
+    padding: 2rem;
+    margin-left: 108px;
+    display: flex;
+    flex-direction: column;
+    background-color: #12121f;
+    gap: 30px;
+    border: 2px solid #2d2d4d;
+    border-radius: 2rem;
+
+}
+
+.inputcontainer {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+input {
+    height: 35px;
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px solid #0b0b16;
+    border: 1px solid #2d2d4d;
+    background-color: #12121f;
+    /* outline: none; */
+
+
+}
+
+select {
+    height: 35px;
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px solid #2d2d4d;
+    background-color: #12121f;
+    outline: none;
+}
+
+.SaveButton {
+    height: 40px;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: rgb(10, 225, 254);
+    color: black;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+
+}
+
+/*  ...................................Contact List...................... */
+
+
+.Contactlist {
+    width: 50%;
+   
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+
+    
+}
+
+.Search {
+    border: 1px solid #2d2d4d;
+    background-color: #12121f;
+    width: 95%;
+    height: 50px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.Contact {
+   
+    height: 400px;
+    gap: 10px;
+    
+    display: flex;
+    flex-direction: column;
+     gap: 10px; 
+    overflow-x: scroll;
+
+    &::-webkit-scrollbar{
+    width: 0;
+} 
+}
+
+.ContactCard {
+
+    border: 1px solid #2d2d4d;
+    background-color: #12121f;
+    border-radius: 1rem;
+    width: 95%;
+
+    padding: 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+
+}
+
+.DetalContaner {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.NameLogo {
+
+    width: 50px;
+    height: 50px;
+    border: 2px solid greenyellow;
+    border-radius: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ContactDetals {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.NameGrop {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.Name {
+    font-size: 1rem;
+    font-size: 700;
+    color: white;
+}
+
+.Grop {
+    font-size: 0.6rem;
+    width: 40px;
+    height: 12px;
+    background-color: #2a1f4d;
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2rem;
+}
+
+.phoneNum {
+    color: white;
+    font-size: 0.8rem;
+
+}
+
+.email {
+    color: white;
+    font-size: 0.7rem;
+}
+
+.buttonContainer {
+    display: flex;
+    gap: 20px;
+}
+
+.Edit,
+.Delete {
+    background-color: #12121f;
+
+    height: 40px;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.7rem;
+}
+
+.Edit {
+    border: 2px solid #63e2e9;
+    color: #63e2e9;
+
+}
+
+.Delete {
+    border: 2px solid rgb(229, 25, 240);
+    color: rgb(241, 119, 248);
+}
+
+@media (max-width:967px){
+    .MainContain{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .AddContact{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin: 0;
+    }
+
+    .Contactlist{
+        width: 100%;
+    }
+
+    
+.Search{
+    width: 100%;
+}
+.ContactCard{
+    width: 100%;
+}
+
+    
+}
+
+

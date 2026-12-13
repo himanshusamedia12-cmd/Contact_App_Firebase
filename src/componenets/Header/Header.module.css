@@ -1,0 +1,30 @@
+.Header{
+    padding: 1.5rem;
+    width: 100%;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    
+    
+}
+
+.Header div{
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+span{
+    color: #b6ff3b;
+}
+
+nav{
+    
+    display:flex;
+
+    gap: 10px;
+}
+
+a{
+    text-decoration: none;
+    font-size: 0.8rem;
+}
