@@ -1,0 +1,77 @@
+.Popup{
+background-color: #12121f;
+border:2px solid #1111de;;
+border-radius: 1rem;
+    width: 30%;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    position: fixed;
+    left: 30%;
+    top:20%   
+}
+.Heading{
+  display: flex;
+  justify-content: space-between;
+}
+
+.Edit{
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: white;
+}
+
+.Cross{
+    background-color: #12121f;
+    color: whitesmoke;
+         width: 35px;
+         height: 35px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.inputcontainer{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+input {
+    height: 35px;
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px solid #0b0b16;
+    border: 1px solid #2d2d4d;
+    background-color: #12121f;
+    /* outline: none; */
+
+
+}
+
+select {
+    height: 35px;
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px solid #2d2d4d;
+    background-color: #12121f;
+    outline: none;
+}
+
+.SaveButton {
+    height: 40px;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: rgb(10, 225, 254);
+    color: black;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+
+}
